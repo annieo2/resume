@@ -6,7 +6,7 @@
 
 /* 檢核表：平滑捲動效果 */
 html {
-    scroll-behavior: smooth;
+    
 }
 
 body {
@@ -55,7 +55,7 @@ body {
 .hero {
     text-align: center;
     padding: 70px 20px;
-    background: linear-gradient(135deg, #d1d175 0%, #7b7de2 100%);
+    background: linear-gradient(135deg, #87caf4 0%, #7b7de2 100%);
     color: white;
 }
 
