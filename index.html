@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
+
 <head>
     <meta charset="UTF-8">
     <!-- 檢核表：手機版顯示正常需要這行 -->
@@ -7,6 +8,7 @@
     <title>蘇郡儒 | 個人簡歷</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- 導覽列：點選後平滑捲動到對應區塊 -->
     <nav class="navbar">
@@ -32,7 +34,17 @@
     </header>
 
     <main>
-        <!-- 技能區：之後在 feature/A 或 feature/B 分支加入（A/B 測試） -->
+        <section id="skills" class="section fade-in">
+            <h2>技能</h2>
+            <div class="tags">
+                <span class="tag big">HTML / CSS</span>
+                <span class="tag">醫療資料去識別化</span>
+                <span class="tag big">Java</span>
+                <span class="tag">Git / GitHub</span>
+                <span class="tag small">資訊安全</span>
+                <span class="tag small">Canva</span>
+            </div>
+        </section>
 
         <!-- 經歷時間軸（至少 3 個事件） -->
         <section id="timeline" class="section fade-in">
@@ -67,34 +79,34 @@
         </section>
 
         <section id="portfolio" class="section fade-in">
-    <h2>作品集</h2>
-    <div class="cards">
-        <div class="card">
-            <img src="https://placehold.co/400x220?text=De-identification" alt="資安專題">
-            <div class="card-body">
-                <h3>醫療資料去識別化專題</h3>
-                <p>探討醫療資料去識別化方法，以及 LLM 分析資料可能造成的隱私再識別風險。</p>
-                <p><strong>角色分工：</strong>個人獨立完成</p>
+            <h2>作品集</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="https://placehold.co/400x220?text=De-identification" alt="資安專題">
+                    <div class="card-body">
+                        <h3>醫療資料去識別化專題</h3>
+                        <p>探討醫療資料去識別化方法，以及 LLM 分析資料可能造成的隱私再識別風險。</p>
+                        <p><strong>角色分工：</strong>個人獨立完成</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://placehold.co/400x220?text=Java" alt="Java 作業">
+                    <div class="card-body">
+                        <h3>Java 程式作業</h3>
+                        <p>課程中完成的程式練習，熟悉物件導向與除錯流程。</p>
+                        <p><strong>角色分工：</strong>個人獨立完成</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://placehold.co/400x220?text=Calculator" alt="計算機網頁">
+                    <div class="card-body">
+                        <h3>計算機網頁</h3>
+                        <p>用 HTML / CSS / JavaScript 製作的簡易計算機，練習 Git 版本控制流程。</p>
+                        <p><strong>角色分工：</strong>個人獨立完成</p>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="card">
-            <img src="https://placehold.co/400x220?text=Java" alt="Java 作業">
-            <div class="card-body">
-                <h3>Java 程式作業</h3>
-                <p>課程中完成的程式練習，熟悉物件導向與除錯流程。</p>
-                <p><strong>角色分工：</strong>個人獨立完成</p>
-            </div>
-        </div>
-        <div class="card">
-            <img src="https://placehold.co/400x220?text=Calculator" alt="計算機網頁">
-            <div class="card-body">
-                <h3>計算機網頁</h3>
-                <p>用 HTML / CSS / JavaScript 製作的簡易計算機，練習 Git 版本控制流程。</p>
-                <p><strong>角色分工：</strong>個人獨立完成</p>
-            </div>
-        </div>
-    </div>
-</section>
+        </section>
     </main>
 
     <footer>
@@ -103,4 +115,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
