@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <!-- 檢核表：手機版顯示正常需要這行 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蘇郡儒 | 個人簡歷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 導覽列：點選後平滑捲動到對應區塊 -->
+    <nav class="navbar">
+        <span class="logo">蘇郡儒</span>
+        <ul>
+            <li><a href="#about">關於我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#timeline">經歷</a></li>
+            <li><a href="#portfolio">作品集</a></li>
+        </ul>
+    </nav>
+
+    <!-- 個人資訊區塊 -->
+    <header id="about" class="hero">
+        <!-- 把你的照片命名為 me.jpg 放在同一個資料夾 -->
+        <img src="me.jpg" alt="我的照片" class="avatar">
+        <h1>蘇郡儒</h1>
+        <p class="tagline">輔仁大學 醫學資訊與創新應用學士學位學程｜對醫療資訊與資訊安全有興趣</p>
+        <div class="contact">
+            <a href="mailto:uuuunroo@gmail.com">✉ uuuunroo@gmail.com</a>
+            <a href="https://github.com/annieo2" target="_blank">GitHub</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 技能區：之後在 feature/A 或 feature/B 分支加入（A/B 測試） -->
+
+        <!-- 經歷時間軸（至少 3 個事件） -->
+        <section id="timeline" class="section fade-in">
+            <h2>學習／工作經歷</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="date">2025.09</span>
+                    <h3>進入輔仁大學 醫學資訊與創新應用學士學位學程</h3>
+                    <p>開始學習程式設計、醫療資訊與資料處理。</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2026.11</span>
+                    <h3>Java 程式設計課程</h3>
+                    <p>每週完成程式作業，練習物件導向與基本演算法。</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2026.12</span>
+                    <h3>醫學資訊概論 小組報告</h3>
+                    <p>與組員合作介紹公共衛生資訊學與預防接種資訊系統。</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2026.12</span>
+                    <h3>資安實務自主學習專題</h3>
+                    <p>研究醫療資料去識別化，以及大型語言模型帶來的再識別風險。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 作品集：之後在 feature/portfolio 分支加入（PR 練習） -->
+    </main>
+
+    <footer>
+        <p>© 2026 蘇郡儒</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
