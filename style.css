@@ -55,7 +55,7 @@ body {
 .hero {
     text-align: center;
     padding: 70px 20px;
-    background: linear-gradient(135deg, #93d2f0 0%, #afb0eb 100%);
+    background: linear-gradient(135deg, #d1d175 0%, #7b7de2 100%);
     color: white;
 }
 
@@ -155,4 +155,40 @@ footer {
         gap: 14px;
         font-size: 0.9em;
     }
+}
+
+/* ---------- 作品集卡片 ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* 檢核表：hover 放大 + 陰影 */
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.card-body a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
 }
